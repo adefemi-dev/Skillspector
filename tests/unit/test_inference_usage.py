@@ -254,7 +254,7 @@ def test_standardized_bedrock_total_is_recomputed_from_normalized_partitions() -
             "input_token_details": {"cache_read": 15},
         },
         response_metadata={
-            "model": "us.anthropic.claude-sonnet-4-6-20250915-v1:0",
+            "model": "us.anthropic.claude-sonnet-4-6",
         },
     )
 
@@ -264,7 +264,7 @@ def test_standardized_bedrock_total_is_recomputed_from_normalized_partitions() -
         node="meta_analyzer",
         request_kind="structured_output",
         provider="bedrock",
-        requested_model="us.anthropic.claude-sonnet-4-6-20250915-v1:0",
+        requested_model="us.anthropic.claude-sonnet-4-6",
     )
 
     assert record is not None

@@ -632,13 +632,13 @@ class TestGetChatModel:
             "skillspector.providers.bedrock.provider.BedrockProvider.create_chat_model",
             return_value=fake_model,
         ):
-            chat_model = get_chat_model(model="us.anthropic.claude-sonnet-4-6-20250915-v1:0")
+            chat_model = get_chat_model(model="us.anthropic.claude-sonnet-4-6")
 
         assert chat_model_provider_name(chat_model) == "bedrock"
         collector = new_inference_usage_collector(
             node="meta_analyzer",
             request_kind="structured_output",
-            model="us.anthropic.claude-sonnet-4-6-20250915-v1:0",
+            model="us.anthropic.claude-sonnet-4-6",
             chat_model=chat_model,
         )
         message = AIMessage(
